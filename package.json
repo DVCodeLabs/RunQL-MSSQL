@@ -53,6 +53,6 @@
     "typescript": "^5.7.2"
   },
   "dependencies": {
-    "mssql": "^12.5.4"
+    "mssql": "^12.8.4"
   }
 }
